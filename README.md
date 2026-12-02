@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="88n77: AI agents, automation, web3 tooling" width="100%">
+  <img src="assets/banner.svg?v=2" alt="88n77: AI agents, automation, web3 tooling" width="100%">
 </p>
 
 <p align="center">
