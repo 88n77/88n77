@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="88n77: automation, bots, web3 tooling" width="100%">
+  <img src="assets/banner.svg" alt="88n77: AI agents, automation, web3 tooling" width="100%">
 </p>
 
 <p align="center">
   <a href="https://88n77.com"><img src="https://img.shields.io/badge/88n77.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=ff6900" alt="Website"></a>
   <a href="https://x.com/88n77n"><img src="https://img.shields.io/badge/@88n77n-0a0a0a?style=for-the-badge&logo=x&logoColor=ff6900" alt="X"></a>
   <a href="https://t.me/n88n77crypt"><img src="https://img.shields.io/badge/Channel-0a0a0a?style=for-the-badge&logo=telegram&logoColor=ff6900" alt="Telegram channel"></a>
-  <a href="https://t.me/nn88n77"><img src="https://img.shields.io/badge/Order_a_bot-ff6900?style=for-the-badge&logo=telegram&logoColor=0a0a0a" alt="Order a bot"></a>
+  <a href="https://t.me/nn88n77"><img src="https://img.shields.io/badge/Hire_me-ff6900?style=for-the-badge&logo=telegram&logoColor=0a0a0a" alt="Hire me"></a>
 </p>
 
 ### Hey, I'm Nazar
 
-I build software that does the boring work for you: browser automation, Telegram bots, web3 tooling and Windows desktop apps.
-I take a project from the first recon of a site's traffic to a packaged, licensed `.exe` or a bot running 24/7 on a server.
+I build AI agents and software that do the boring work for you: autonomous agents, browser automation, web3 tooling and Windows desktop apps.
+I take a project from the first recon of a site's traffic to a packaged, licensed `.exe` or an agent running 24/7 on a server.
 
 ### What I build
 
 | | |
 |---|---|
+| **AI agents** | LLM agents on Claude and Gemini that run 24/7: research and content agents, analytics digests, voice assistants that can act on a PC, Telegram and Mini Apps as their interface |
 | **Browser automation** | Playwright and Chrome DevTools Protocol, traffic recon, turning a website into a clean API client, antidetect setups |
-| **Telegram bots** | aiogram bots, Mini Apps, reminders, reports, voice-to-text with Gemini |
 | **Web3 tooling** | EVM and Solana signing, SIWE logins, on-chain flows, multi-wallet runners with proxies |
 | **Monitors and alerts** | CEX/DEX spread scanners, new-token radars, price and status pings to Telegram |
 | **Desktop software** | Windows apps with a GUI, installers, HWID licensing, Nuitka builds |
@@ -48,7 +48,7 @@ I take a project from the first recon of a site's traffic to a packaged, license
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://t.me/nn88n77">Your project here</a></h4>
-      Farming runners, monitors, Telegram bots, scrapers, desktop tools. Most of my client work is private, so ask for a demo.<br><br>
+      AI agents, farming runners, monitors, scrapers, desktop tools. Most of my client work is private, so ask for a demo.<br><br>
       <a href="https://t.me/nn88n77">Message me on Telegram</a>
     </td>
   </tr>
@@ -58,6 +58,8 @@ I take a project from the first recon of a site's traffic to a packaged, license
 
 <p>
   <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=ff6900" alt="Python">
+  <img src="https://img.shields.io/badge/Claude_API-0a0a0a?style=flat-square&logo=anthropic&logoColor=ff6900" alt="Claude API">
+  <img src="https://img.shields.io/badge/Gemini-0a0a0a?style=flat-square&logo=googlegemini&logoColor=ff6900" alt="Gemini">
   <img src="https://img.shields.io/badge/Playwright-0a0a0a?style=flat-square&logo=playwright&logoColor=ff6900" alt="Playwright">
   <img src="https://img.shields.io/badge/aiohttp-0a0a0a?style=flat-square&logo=aiohttp&logoColor=ff6900" alt="aiohttp">
   <img src="https://img.shields.io/badge/web3.py-0a0a0a?style=flat-square&logo=ethereum&logoColor=ff6900" alt="web3.py">
@@ -74,5 +76,5 @@ I take a project from the first recon of a site's traffic to a packaged, license
 
 ### Work with me
 
-Need a bot, a scraper or a tool built around your workflow?
+Need an AI agent, a bot or a tool built around your workflow?
 Message me on Telegram at [@nn88n77](https://t.me/nn88n77) and tell me what you want to automate.
