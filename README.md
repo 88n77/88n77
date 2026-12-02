@@ -32,7 +32,9 @@ I take a project from the first recon of a site's traffic to a packaged, license
     <td width="50%" valign="top">
       <h4><a href="https://8nid.com">8nID Anty</a></h4>
       Antidetect browser on my own Chromium fork with an Electron profile manager: fingerprint and WebRTC spoofing, bulk profile creation.<br><br>
-      <a href="https://8nid.com">Website</a> · <a href="https://github.com/88n77/8nid-anty-pro/releases">Releases</a>
+      <a href="https://github.com/88n77/8nid-anty-pro/releases/latest"><img src="https://img.shields.io/github/v/release/88n77/8nid-anty-pro?style=flat-square&label=latest&color=ff6900&labelColor=0a0a0a" alt="Latest release"></a>
+      <a href="https://github.com/88n77/8nid-anty-pro/releases/latest"><img src="https://img.shields.io/github/release-date/88n77/8nid-anty-pro?style=flat-square&label=updated&color=0a0a0a&labelColor=0a0a0a" alt="Release date"></a><br><br>
+      <a href="https://dl.8nid.com/8nID-Anty-Setup.exe">Download for Windows</a> · <a href="https://8nid.com">Website</a> · <a href="https://github.com/88n77/8nid-anty-pro/releases">Changelog</a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/88n77/taskpinger">TaskPinger</a></h4>
