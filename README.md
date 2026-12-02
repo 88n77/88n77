@@ -42,14 +42,14 @@ I take a project from the first recon of a site's traffic to a packaged, license
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/88n77/Discord-Auto-Bot">Discord Auto Bot</a></h4>
-      Gemini-powered auto-replies in Discord DMs and channels: multiple tokens, proxies, key rotation on rate limits.<br><br>
-      <code>Python</code> <code>Gemini</code> <code>Discord API</code>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://88n77.com">88n77.com</a></h4>
       Brand hub: projects, socials and custom development. Bilingual EN/UA, particle wordmark, deployed on Vercel.<br><br>
       <a href="https://github.com/88n77/88n77-landing">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://t.me/nn88n77">Your project here</a></h4>
+      Farming runners, monitors, Telegram bots, scrapers, desktop tools. Most of my client work is private, so ask for a demo.<br><br>
+      <a href="https://t.me/nn88n77">Message me on Telegram</a>
     </td>
   </tr>
 </table>
